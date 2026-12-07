@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-06T17:38:07.010855+00:00",
+  "updated_at": "2026-12-07T02:13:37.393055+00:00",
   "data_referencia": "2026-12-06",
   "airport_icao": "SBTE",
   "airport_name": "Teresina",
   "airport_info": {
-    "sg_aerodromo_icao": "SBTE",
-    "sg_aerodromo_iata": "THE",
-    "descricao": "SENADOR PETRÔNIO PORTELLA - TERESINA - PI - BRASIL"
+    "sg_aerodromo_icao": "SBRP",
+    "sg_aerodromo_iata": "RAO",
+    "descricao": "LEITE LOPES - RIBEIRÃO PRETO - SP - BRASIL"
   },
   "source": "SIROS/ANAC",
   "source_url": "https://sas.anac.gov.br/sas/siros_api/",
